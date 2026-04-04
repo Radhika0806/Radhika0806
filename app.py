@@ -200,7 +200,7 @@ st.markdown('<p class="hero-tagline">Data Analyst &bull; BI Engineer &bull; AI/M
 st.markdown("""
 <div class="hero-links">
     <a href="mailto:garimagarg176@gmail.com">garimagarg176@gmail.com</a>
-    <a href="tel:+918683812258">+91 8683812258</a>
+
     <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
     <a href="https://github.com/Radhika0806" target="_blank">GitHub</a>
 </div>
@@ -230,7 +230,7 @@ st.markdown("")
 # ======================== METRICS ========================
 m1, m2, m3, m4 = st.columns(4)
 metrics = [
-    ("88.5%", "B.Tech CS Score"),
+    ("76.5%", "B.Tech CS Score"),
     ("6+", "Deployed Projects"),
     ("74K+", "Records Analyzed"),
     ("92%", "Best Model Accuracy"),
@@ -276,7 +276,7 @@ st.markdown("""
             </div>
         </div>
         <div style="text-align:right;">
-            <div class="number" style="font-size:28px;">88.5%</div>
+            <div class="number" style="font-size:28px;">76.5%</div>
             <div style="font-size:12px; color:#6e7681;">Aug 2021 -- July 2025</div>
             <div style="font-size:11px; color:#667eea; margin-top:4px;">Rank #4 in Department</div>
         </div>
