@@ -160,6 +160,50 @@ st.markdown("""
 #MainMenu {visibility: hidden;}
 footer {visibility: hidden;}
 header {visibility: hidden;}
+
+/* ====== MOBILE RESPONSIVE ====== */
+@media (max-width: 768px) {
+    .hero-name {font-size: 32px !important; letter-spacing: -1px;}
+    .hero-tagline {font-size: 13px !important; letter-spacing: 1.5px;}
+    .hero-links a {
+        padding: 6px 14px; font-size: 12px; margin-right: 5px;
+        margin-bottom: 6px;
+    }
+    .glow-card {padding: 16px;}
+    .glow-card .number {font-size: 24px;}
+    .glow-card .label {font-size: 10px;}
+    .glow-header {font-size: 12px; letter-spacing: 3px; margin-top: 25px;}
+    .skill-pill {padding: 4px 10px; font-size: 11px; margin: 3px;}
+    .timeline-item {padding-left: 16px; margin-left: 5px;}
+    .timeline-role {font-size: 15px;}
+    .timeline-company {font-size: 13px;}
+    .timeline-bullets {font-size: 13px; line-height: 1.7;}
+    .project-card-v2 {padding: 18px; min-height: auto;}
+    .project-card-v2 h4 {font-size: 15px;}
+    .project-card-v2 .desc {font-size: 13px;}
+    .cert-item {font-size: 13px; padding: 10px 0;}
+    .premium-footer p {font-size: 12px !important;}
+
+    /* Stack Streamlit columns on mobile */
+    [data-testid="column"] {
+        width: 100% !important; flex: 100% !important;
+        min-width: 100% !important;
+    }
+    /* Education card mobile */
+    .glow-card div[style*="display:flex"] {
+        flex-direction: column !important;
+    }
+    .glow-card div[style*="text-align:right"] {
+        text-align: left !important; margin-top: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-name {font-size: 26px !important;}
+    .hero-tagline {font-size: 11px !important;}
+    .glow-card .number {font-size: 20px;}
+    .skill-pill {padding: 3px 8px; font-size: 10px;}
+}
 </style>
 """, unsafe_allow_html=True)
 
