@@ -258,7 +258,7 @@ st.markdown("")
 st.markdown('<p class="glow-header">About</p>', unsafe_allow_html=True)
 st.markdown("""
 <p style="color:#c9d1d9; font-size:16px; line-height:1.8; max-width:800px;">
-I turn raw data into business decisions. Currently at <b style="color:#667eea;">Primetrade.ai</b>
+I turn raw data into business decisions. Currently at <b style="color:#667eea;">AnythingAI</b>
 analyzing 2M+ market records and building automated reporting systems.
 I build Power BI dashboards, write complex SQL, design data models, and deploy
 ML-powered applications -- all the way from messy data to production-ready insights.
@@ -292,7 +292,7 @@ st.markdown('<p class="glow-header">Experience</p>', unsafe_allow_html=True)
 
 st.markdown("""
 <div class="timeline-item">
-    <div class="timeline-company">Primetrade.ai</div>
+    <div class="timeline-company">AnythingAI</div>
     <div class="timeline-role">AI / Data Analytics Intern</div>
     <div class="timeline-date">Mar 2026 -- Present</div>
     <div class="timeline-bullets">
