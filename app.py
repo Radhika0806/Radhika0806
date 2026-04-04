@@ -1,9 +1,7 @@
 import streamlit as st
-import time
 
 st.set_page_config(page_title="Garima Garg | Portfolio", page_icon="G", layout="wide")
 
-# --- Premium CSS ---
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
@@ -11,7 +9,6 @@ st.markdown("""
 * {font-family: 'Inter', sans-serif;}
 .main {background: linear-gradient(180deg, #0a0a0f 0%, #0d1117 50%, #0a0a0f 100%);}
 
-/* Animated gradient name */
 .hero-name {
     font-size: 56px; font-weight: 900; letter-spacing: -2px;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #667eea 75%, #764ba2 100%);
@@ -25,12 +22,10 @@ st.markdown("""
     50% {background-position: 100% 50%;}
     100% {background-position: 0% 50%;}
 }
-
 .hero-tagline {
     font-size: 20px; color: #8b949e; font-weight: 300;
     letter-spacing: 3px; text-transform: uppercase; margin-top: 8px;
 }
-
 .hero-links a {
     color: #c9d1d9 !important; text-decoration: none !important;
     padding: 8px 20px; border: 1px solid #30363d; border-radius: 25px;
@@ -42,27 +37,22 @@ st.markdown("""
     box-shadow: 0 0 15px rgba(102,126,234,0.3);
 }
 
-/* Glowing section headers */
 .glow-header {
     font-size: 14px; font-weight: 600; letter-spacing: 4px;
-    text-transform: uppercase; color: #667eea; margin-top: 40px;
-    margin-bottom: 20px;
+    text-transform: uppercase; color: #667eea; margin-top: 40px; margin-bottom: 20px;
 }
 .glow-header::before {
     content: ''; display: inline-block; width: 30px; height: 2px;
     background: #667eea; margin-right: 12px; vertical-align: middle;
 }
 
-/* Metric cards with glow */
 .glow-card {
     background: linear-gradient(145deg, #161b22 0%, #1a1f2e 100%);
     border: 1px solid #21262d; border-radius: 16px; padding: 24px;
-    text-align: center; position: relative; overflow: hidden;
-    transition: all 0.3s ease;
+    text-align: center; transition: all 0.3s ease;
 }
 .glow-card:hover {
-    border-color: #667eea;
-    box-shadow: 0 0 30px rgba(102,126,234,0.15);
+    border-color: #667eea; box-shadow: 0 0 30px rgba(102,126,234,0.15);
     transform: translateY(-2px);
 }
 .glow-card .number {
@@ -75,23 +65,18 @@ st.markdown("""
     letter-spacing: 1px; text-transform: uppercase;
 }
 
-/* Skill pills */
 .skill-pill {
     display: inline-block; padding: 6px 16px; margin: 4px;
     border-radius: 25px; font-size: 13px; font-weight: 500;
     border: 1px solid transparent; transition: all 0.3s ease;
 }
-.skill-pill:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-}
+.skill-pill:hover {transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.3);}
 .pill-blue {background: rgba(102,126,234,0.15); color: #667eea; border-color: rgba(102,126,234,0.3);}
 .pill-purple {background: rgba(118,75,162,0.15); color: #a78bfa; border-color: rgba(118,75,162,0.3);}
 .pill-pink {background: rgba(240,147,251,0.15); color: #f093fb; border-color: rgba(240,147,251,0.3);}
 .pill-green {background: rgba(52,211,153,0.15); color: #34d399; border-color: rgba(52,211,153,0.3);}
 .pill-amber {background: rgba(251,191,36,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.3);}
 
-/* Experience timeline */
 .timeline-item {
     border-left: 2px solid #667eea; padding-left: 24px;
     margin-left: 10px; margin-bottom: 30px; position: relative;
@@ -106,11 +91,10 @@ st.markdown("""
 .timeline-date {font-size: 13px; color: #6e7681; margin-top: 2px;}
 .timeline-bullets {color: #c9d1d9; font-size: 14px; line-height: 1.8; margin-top: 10px;}
 
-/* Project cards premium */
 .project-card-v2 {
     background: linear-gradient(145deg, #161b22 0%, #1c2130 100%);
     border: 1px solid #21262d; border-radius: 16px;
-    padding: 28px; margin: 8px 0; min-height: 280px;
+    padding: 28px; margin: 8px 0; min-height: 260px;
     transition: all 0.4s ease; position: relative; overflow: hidden;
 }
 .project-card-v2::before {
@@ -119,8 +103,7 @@ st.markdown("""
     opacity: 0; transition: opacity 0.3s ease;
 }
 .project-card-v2:hover {
-    border-color: #667eea;
-    box-shadow: 0 8px 30px rgba(102,126,234,0.12);
+    border-color: #667eea; box-shadow: 0 8px 30px rgba(102,126,234,0.12);
     transform: translateY(-4px);
 }
 .project-card-v2:hover::before {opacity: 1;}
@@ -132,9 +115,8 @@ st.markdown("""
     font-size: 13px; font-weight: 600; display: inline-block; margin-top: 14px;
     transition: all 0.2s;
 }
-.project-card-v2 a:hover {color: #f093fb !important; letter-spacing: 0.5px;}
+.project-card-v2 a:hover {color: #f093fb !important;}
 
-/* Cert items */
 .cert-item {
     display: flex; align-items: center; padding: 12px 0;
     border-bottom: 1px solid #161b22; color: #c9d1d9; font-size: 14px;
@@ -144,7 +126,20 @@ st.markdown("""
     background: linear-gradient(135deg, #667eea, #764ba2); flex-shrink: 0;
 }
 
-/* Footer */
+/* Beyond work card */
+.hobby-card {
+    background: linear-gradient(145deg, #161b22 0%, #1a1f2e 100%);
+    border: 1px solid #21262d; border-radius: 16px; padding: 20px;
+    text-align: center; transition: all 0.3s ease;
+}
+.hobby-card:hover {
+    border-color: #764ba2; box-shadow: 0 0 20px rgba(118,75,162,0.2);
+    transform: translateY(-3px);
+}
+.hobby-icon {font-size: 28px; margin-bottom: 8px;}
+.hobby-title {font-size: 14px; font-weight: 600; color: #c9d1d9;}
+.hobby-sub {font-size: 12px; color: #6e7681; margin-top: 4px;}
+
 .premium-footer {
     text-align: center; padding: 40px 20px; margin-top: 40px;
     border-top: 1px solid #21262d;
@@ -156,19 +151,14 @@ st.markdown("""
 }
 .premium-footer a:hover {color: #f093fb !important;}
 
-/* Hide streamlit branding */
 #MainMenu {visibility: hidden;}
 footer {visibility: hidden;}
 header {visibility: hidden;}
 
-/* ====== MOBILE RESPONSIVE ====== */
 @media (max-width: 768px) {
     .hero-name {font-size: 32px !important; letter-spacing: -1px;}
     .hero-tagline {font-size: 13px !important; letter-spacing: 1.5px;}
-    .hero-links a {
-        padding: 6px 14px; font-size: 12px; margin-right: 5px;
-        margin-bottom: 6px;
-    }
+    .hero-links a {padding: 6px 14px; font-size: 12px; margin-right: 5px; margin-bottom: 6px;}
     .glow-card {padding: 16px;}
     .glow-card .number {font-size: 24px;}
     .glow-card .label {font-size: 10px;}
@@ -183,21 +173,14 @@ header {visibility: hidden;}
     .project-card-v2 .desc {font-size: 13px;}
     .cert-item {font-size: 13px; padding: 10px 0;}
     .premium-footer p {font-size: 12px !important;}
-
-    /* Stack Streamlit columns on mobile */
+    .hobby-card {padding: 14px;}
+    .hobby-icon {font-size: 22px;}
     [data-testid="column"] {
-        width: 100% !important; flex: 100% !important;
-        min-width: 100% !important;
+        width: 100% !important; flex: 100% !important; min-width: 100% !important;
     }
-    /* Education card mobile */
-    .glow-card div[style*="display:flex"] {
-        flex-direction: column !important;
-    }
-    .glow-card div[style*="text-align:right"] {
-        text-align: left !important; margin-top: 12px;
-    }
+    .glow-card div[style*="display:flex"] {flex-direction: column !important;}
+    .glow-card div[style*="text-align:right"] {text-align: left !important; margin-top: 12px;}
 }
-
 @media (max-width: 480px) {
     .hero-name {font-size: 26px !important;}
     .hero-tagline {font-size: 11px !important;}
@@ -211,40 +194,45 @@ header {visibility: hidden;}
 # ======================== HERO ========================
 st.markdown("")
 st.markdown("")
-col1, col2 = st.columns([3, 1])
 
-with col1:
-    st.markdown('<p class="hero-name">Garima Garg</p>', unsafe_allow_html=True)
-    st.markdown('<p class="hero-tagline">Data Analyst &bull; BI Engineer &bull; AI/ML</p>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="hero-links">
-        <a href="mailto:garimagarg176@gmail.com">garimagarg176@gmail.com</a>
-        <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
-        <a href="https://github.com/Radhika0806" target="_blank">GitHub</a>
-    </div>
-    """, unsafe_allow_html=True)
-
-with col2:
-    st.markdown("""
-    <div class="glow-card" style="margin-bottom:10px;">
-        <div class="number">88.5%</div>
-        <div class="label">B.Tech CS &bull; Data Science</div>
-    </div>
-    <div class="glow-card">
-        <div class="number">#4</div>
-        <div class="label">Department Rank</div>
-    </div>
-    """, unsafe_allow_html=True)
+st.markdown('<p class="hero-name">Garima Garg</p>', unsafe_allow_html=True)
+st.markdown('<p class="hero-tagline">Data Analyst &bull; BI Engineer &bull; AI/ML Practitioner</p>', unsafe_allow_html=True)
+st.markdown("""
+<div class="hero-links">
+    <a href="mailto:garimagarg176@gmail.com">garimagarg176@gmail.com</a>
+    <a href="tel:+918683812258">+91 8683812258</a>
+    <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Radhika0806" target="_blank">GitHub</a>
+</div>
+""", unsafe_allow_html=True)
 
 st.markdown("")
+st.markdown("")
+
+# ======================== ABOUT ========================
+st.markdown('<p class="glow-header">Who am I?</p>', unsafe_allow_html=True)
+st.markdown("""
+<p style="color:#c9d1d9; font-size:16px; line-height:1.9; max-width:850px;">
+I'm a data person who genuinely enjoys the process -- from cleaning messy datasets at 2 AM
+to watching a dashboard finally tell the right story.
+I build <b style="color:#667eea;">Power BI dashboards</b>, write <b style="color:#a78bfa;">complex SQL</b>,
+design <b style="color:#f093fb;">data models</b>, and deploy
+<b style="color:#34d399;">ML-powered applications</b> end-to-end.
+<br><br>
+Outside of work, I'm probably on a badminton court, learning a new Japanese phrase,
+figuring out a piano piece, or reading a book with too many bookmarks in it.
+I love connecting with people, having good conversations, and finding fun in everything I do.
+</p>
+""", unsafe_allow_html=True)
+
 st.markdown("")
 
 # ======================== METRICS ========================
 m1, m2, m3, m4 = st.columns(4)
 metrics = [
-    ("2M+", "Records Analyzed"),
-    ("313+", "Strategies Tested"),
+    ("88.5%", "B.Tech CS Score"),
     ("6+", "Deployed Projects"),
+    ("74K+", "Records Analyzed"),
     ("92%", "Best Model Accuracy"),
 ]
 for col, (num, label) in zip([m1, m2, m3, m4], metrics):
@@ -254,27 +242,14 @@ for col, (num, label) in zip([m1, m2, m3, m4], metrics):
 st.markdown("")
 st.markdown("")
 
-# ======================== ABOUT ========================
-st.markdown('<p class="glow-header">About</p>', unsafe_allow_html=True)
-st.markdown("""
-<p style="color:#c9d1d9; font-size:16px; line-height:1.8; max-width:800px;">
-I turn raw data into business decisions. Currently at <b style="color:#667eea;">AnythingAI</b>
-analyzing 2M+ market records and building automated reporting systems.
-I build Power BI dashboards, write complex SQL, design data models, and deploy
-ML-powered applications -- all the way from messy data to production-ready insights.
-</p>
-""", unsafe_allow_html=True)
-
-st.markdown("")
-
 # ======================== SKILLS ========================
-st.markdown('<p class="glow-header">Skills</p>', unsafe_allow_html=True)
+st.markdown('<p class="glow-header">What I work with</p>', unsafe_allow_html=True)
 
 skill_groups = [
     ("pill-blue", ["Python", "SQL", "DAX", "Java"]),
     ("pill-purple", ["Power BI", "Power Query", "Excel", "Streamlit", "Matplotlib", "Seaborn"]),
-    ("pill-green", ["Data Modeling", "Data Warehousing", "ETL", "Data Quality", "API Integrations"]),
-    ("pill-pink", ["Scikit-Learn", "PyTorch", "NLP", "RAG", "SHAP", "HuggingFace", "Deep Learning"]),
+    ("pill-green", ["Data Modeling", "Data Warehousing", "ETL", "Data Quality", "API Integrations", "Data Pipelines"]),
+    ("pill-pink", ["Scikit-Learn", "PyTorch", "NLP", "RAG", "SHAP", "HuggingFace", "Deep Learning", "TensorFlow"]),
     ("pill-amber", ["GitHub", "Jupyter", "Google Colab", "Flask", "REST APIs"]),
 ]
 
@@ -283,6 +258,31 @@ for cls, items in skill_groups:
     for item in items:
         all_pills += f'<span class="skill-pill {cls}">{item}</span>'
 st.markdown(all_pills, unsafe_allow_html=True)
+
+st.markdown("")
+st.markdown("")
+
+# ======================== EDUCATION ========================
+st.markdown('<p class="glow-header">Education</p>', unsafe_allow_html=True)
+
+st.markdown("""
+<div class="glow-card" style="text-align:left; padding:28px;">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+            <div style="font-size:18px; font-weight:700; color:#fff;">DPG Institute of Technology and Management</div>
+            <div style="font-size:14px; color:#8b949e; margin-top:4px;">B.Tech in Computer Science (Specialization in Data Science)</div>
+            <div style="font-size:13px; color:#6e7681; margin-top:8px;">
+                Data Analysis, Data Modeling, DBMS, Machine Learning, Deep Learning, NLP, GenAI & LLMs
+            </div>
+        </div>
+        <div style="text-align:right;">
+            <div class="number" style="font-size:28px;">88.5%</div>
+            <div style="font-size:12px; color:#6e7681;">Aug 2021 -- July 2025</div>
+            <div style="font-size:11px; color:#667eea; margin-top:4px;">Rank #4 in Department</div>
+        </div>
+    </div>
+</div>
+""", unsafe_allow_html=True)
 
 st.markdown("")
 st.markdown("")
@@ -296,11 +296,10 @@ st.markdown("""
     <div class="timeline-role">AI / Data Analytics Intern</div>
     <div class="timeline-date">Mar 2026 -- Present</div>
     <div class="timeline-bullets">
-        &bull; Analyzing large-scale crypto market datasets (~2M+ records) to identify trading patterns and actionable insights<br>
-        &bull; Developed and backtested 313+ trading strategies, evaluating KPIs -- ROI, win rate, drawdown, profit %<br>
-        &bull; Built automated reporting dashboards connecting ML outputs and performance metrics (Python + Streamlit)<br>
-        &bull; Performed data quality checks on market feeds, identified anomalies, ensured accuracy and consistency<br>
-        &bull; Automated recurring analysis with Python scripting, optimized data pipelines for faster data availability
+        &bull; Analyzing large-scale market datasets to identify patterns and actionable insights<br>
+        &bull; Building automated reporting dashboards connecting ML outputs and performance metrics<br>
+        &bull; Performing data quality checks, anomaly detection, and ensuring data consistency<br>
+        &bull; Automating recurring analysis with Python scripting and optimizing data pipelines
     </div>
 </div>
 
@@ -309,9 +308,9 @@ st.markdown("""
     <div class="timeline-role">Technology & Management Intern</div>
     <div class="timeline-date">June 2023 -- Sep 2023</div>
     <div class="timeline-bullets">
-        &bull; Led 5-member team to collect, clean, and analyze 1,000+ property records via web scraping<br>
+        &bull; Led 5-member team to collect, clean, and analyze 1,000+ property records<br>
         &bull; Built predictive model (81% accuracy) deployed as Flask interactive dashboard<br>
-        &bull; Collaborated with stakeholders to deliver actionable insights through clear visualizations
+        &bull; Collaborated with stakeholders to deliver actionable insights through visualizations
     </div>
 </div>
 """, unsafe_allow_html=True)
@@ -319,7 +318,7 @@ st.markdown("""
 st.markdown("")
 
 # ======================== PROJECTS ========================
-st.markdown('<p class="glow-header">Projects</p>', unsafe_allow_html=True)
+st.markdown('<p class="glow-header">Things I\'ve built</p>', unsafe_allow_html=True)
 
 projects = [
     {
@@ -391,26 +390,46 @@ for c in certs:
     st.markdown(f'<div class="cert-item"><div class="cert-dot"></div>{c}</div>', unsafe_allow_html=True)
 
 st.markdown("")
+st.markdown("")
 
-# ======================== EDUCATION ========================
-st.markdown('<p class="glow-header">Education</p>', unsafe_allow_html=True)
+# ======================== BEYOND WORK ========================
+st.markdown('<p class="glow-header">Beyond the code</p>', unsafe_allow_html=True)
 
 st.markdown("""
-<div class="glow-card" style="text-align:left; padding:28px;">
-    <div style="display:flex; justify-content:space-between; align-items:center;">
-        <div>
-            <div style="font-size:18px; font-weight:700; color:#fff;">DPG Institute of Technology and Management</div>
-            <div style="font-size:14px; color:#8b949e; margin-top:4px;">B.Tech in Computer Science (Specialization in Data Science)</div>
-            <div style="font-size:13px; color:#6e7681; margin-top:8px;">
-                Coursework: Data Analysis, Data Modeling, DBMS, ML, Deep Learning, NLP, GenAI & LLMs
-            </div>
+<p style="color:#8b949e; font-size:14px; margin-bottom:20px;">
+I believe the best ideas come when you step away from the screen.
+Here's what keeps me going outside of work.
+</p>
+""", unsafe_allow_html=True)
+
+c1, c2, c3, c4, c5 = st.columns(5)
+
+hobbies = [
+    ("c1", "🏸", "Badminton", "Competitive, not gully"),
+    ("c2", "🏀", "Basketball", "& Volleyball, Kho-Kho"),
+    ("c3", "🎹", "Piano", "Learning & playing"),
+    ("c4", "🇯🇵", "Japanese", "Currently learning"),
+    ("c5", "📚", "Books", "Too many bookmarks"),
+]
+
+for col_obj, (_, icon, title, sub) in zip([c1, c2, c3, c4, c5], hobbies):
+    with col_obj:
+        st.markdown(f"""
+        <div class="hobby-card">
+            <div class="hobby-icon">{icon}</div>
+            <div class="hobby-title">{title}</div>
+            <div class="hobby-sub">{sub}</div>
         </div>
-        <div style="text-align:right;">
-            <div class="number" style="font-size:28px;">88.5%</div>
-            <div style="font-size:12px; color:#6e7681;">Aug 2021 -- July 2025</div>
-        </div>
-    </div>
-</div>
+        """, unsafe_allow_html=True)
+
+st.markdown("")
+
+st.markdown("""
+<p style="color:#c9d1d9; font-size:15px; line-height:1.8; max-width:800px; margin-top:20px;">
+I love meeting new people, having honest conversations, and finding something fun in
+whatever I'm doing -- whether it's debugging code, smashing a shuttle, or figuring out
+how to say "I don't understand" in Japanese (まだわかりません, by the way).
+</p>
 """, unsafe_allow_html=True)
 
 st.markdown("")
@@ -419,7 +438,7 @@ st.markdown("")
 # ======================== FOOTER ========================
 st.markdown("""
 <div class="premium-footer">
-    <p style="font-size:15px; color:#c9d1d9;">Let's build something great together.</p>
+    <p style="font-size:16px; color:#c9d1d9;">I'd love to hear from you.</p>
     <p>
         <a href="mailto:garimagarg176@gmail.com">Email</a>
         <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
