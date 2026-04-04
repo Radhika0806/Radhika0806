@@ -409,7 +409,7 @@ hobbies = [
     ("c2", "🏀", "Basketball", "& Volleyball, Kho-Kho"),
     ("c3", "🎹", "Piano", "Learning & playing"),
     ("c4", "🇯🇵", "Japanese", "Currently learning"),
-    ("c5", "📚", "Books", "Too many bookmarks"),
+    ("c5", "📚", "Non-Fiction", "Too many bookmarks"),
 ]
 
 for col_obj, (_, icon, title, sub) in zip([c1, c2, c3, c4, c5], hobbies):
