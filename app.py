@@ -4,17 +4,18 @@ st.set_page_config(page_title="Garima Garg | Portfolio", page_icon="G", layout="
 
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap');
 
-* {font-family: 'Inter', sans-serif;}
-.main {background: linear-gradient(180deg, #0a0a0f 0%, #0d1117 50%, #0a0a0f 100%);}
+* {font-family: 'DM Sans', sans-serif;}
+.main {background: linear-gradient(180deg, #0f0f14 0%, #141318 50%, #0f0f14 100%);}
 
 .hero-name {
     font-size: 56px; font-weight: 900; letter-spacing: -2px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #667eea 75%, #764ba2 100%);
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(135deg, #e8a87c 0%, #d4a5a5 25%, #c9b1ff 50%, #e8a87c 75%, #f0c27f 100%);
     background-size: 200% 200%;
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    animation: gradient-shift 4s ease infinite;
+    animation: gradient-shift 6s ease infinite;
     margin-bottom: 0; line-height: 1.1;
 }
 @keyframes gradient-shift {
@@ -23,8 +24,8 @@ st.markdown("""
     100% {background-position: 0% 50%;}
 }
 .hero-tagline {
-    font-size: 20px; color: #8b949e; font-weight: 300;
-    letter-spacing: 3px; text-transform: uppercase; margin-top: 8px;
+    font-size: 18px; color: #a09db1; font-weight: 300;
+    letter-spacing: 4px; text-transform: uppercase; margin-top: 10px;
 }
 .hero-links a {
     color: #c9d1d9 !important; text-decoration: none !important;
@@ -33,17 +34,17 @@ st.markdown("""
     display: inline-block; margin-top: 15px;
 }
 .hero-links a:hover {
-    border-color: #667eea; color: #667eea !important;
+    border-color: #e8a87c; color: #e8a87c !important;
     box-shadow: 0 0 15px rgba(102,126,234,0.3);
 }
 
 .glow-header {
     font-size: 14px; font-weight: 600; letter-spacing: 4px;
-    text-transform: uppercase; color: #667eea; margin-top: 40px; margin-bottom: 20px;
+    text-transform: uppercase; color: #e8a87c; margin-top: 40px; margin-bottom: 20px;
 }
 .glow-header::before {
     content: ''; display: inline-block; width: 30px; height: 2px;
-    background: #667eea; margin-right: 12px; vertical-align: middle;
+    background: #e8a87c; margin-right: 12px; vertical-align: middle;
 }
 
 .glow-card {
@@ -52,12 +53,12 @@ st.markdown("""
     text-align: center; transition: all 0.3s ease;
 }
 .glow-card:hover {
-    border-color: #667eea; box-shadow: 0 0 30px rgba(102,126,234,0.15);
+    border-color: #e8a87c; box-shadow: 0 0 30px rgba(102,126,234,0.15);
     transform: translateY(-2px);
 }
 .glow-card .number {
     font-size: 36px; font-weight: 900;
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: linear-gradient(135deg, #e8a87c, #c9b1ff);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
 }
 .glow-card .label {
@@ -71,23 +72,23 @@ st.markdown("""
     border: 1px solid transparent; transition: all 0.3s ease;
 }
 .skill-pill:hover {transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.3);}
-.pill-blue {background: rgba(102,126,234,0.15); color: #667eea; border-color: rgba(102,126,234,0.3);}
-.pill-purple {background: rgba(118,75,162,0.15); color: #a78bfa; border-color: rgba(118,75,162,0.3);}
-.pill-pink {background: rgba(240,147,251,0.15); color: #f093fb; border-color: rgba(240,147,251,0.3);}
-.pill-green {background: rgba(52,211,153,0.15); color: #34d399; border-color: rgba(52,211,153,0.3);}
-.pill-amber {background: rgba(251,191,36,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.3);}
+.pill-blue {background: rgba(232,168,124,0.12); color: #e8a87c; border-color: rgba(232,168,124,0.3);}
+.pill-purple {background: rgba(201,177,255,0.12); color: #c9b1ff; border-color: rgba(201,177,255,0.3);}
+.pill-pink {background: rgba(240,194,127,0.12); color: #f0c27f; border-color: rgba(240,194,127,0.3);}
+.pill-green {background: rgba(167,211,178,0.12); color: #a7d3b2; border-color: rgba(167,211,178,0.3);}
+.pill-amber {background: rgba(212,165,165,0.12); color: #d4a5a5; border-color: rgba(212,165,165,0.3);}
 
 .timeline-item {
-    border-left: 2px solid #667eea; padding-left: 24px;
+    border-left: 2px solid #e8a87c; padding-left: 24px;
     margin-left: 10px; margin-bottom: 30px; position: relative;
 }
 .timeline-item::before {
     content: ''; position: absolute; left: -7px; top: 0;
     width: 12px; height: 12px; border-radius: 50%;
-    background: #667eea; box-shadow: 0 0 10px rgba(102,126,234,0.5);
+    background: #e8a87c; box-shadow: 0 0 10px rgba(102,126,234,0.5);
 }
 .timeline-role {font-size: 18px; font-weight: 700; color: #ffffff;}
-.timeline-company {font-size: 15px; color: #667eea; font-weight: 500;}
+.timeline-company {font-size: 15px; color: #e8a87c; font-weight: 500;}
 .timeline-date {font-size: 13px; color: #6e7681; margin-top: 2px;}
 .timeline-bullets {color: #c9d1d9; font-size: 14px; line-height: 1.8; margin-top: 10px;}
 
@@ -99,23 +100,23 @@ st.markdown("""
 }
 .project-card-v2::before {
     content: ''; position: absolute; top: 0; left: 0; right: 0;
-    height: 3px; background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+    height: 3px; background: linear-gradient(90deg, #e8a87c, #c9b1ff, #f0c27f);
     opacity: 0; transition: opacity 0.3s ease;
 }
 .project-card-v2:hover {
-    border-color: #667eea; box-shadow: 0 8px 30px rgba(102,126,234,0.12);
+    border-color: #e8a87c; box-shadow: 0 8px 30px rgba(102,126,234,0.12);
     transform: translateY(-4px);
 }
 .project-card-v2:hover::before {opacity: 1;}
 .project-card-v2 h4 {color: #ffffff; margin: 0 0 8px 0; font-size: 17px; font-weight: 700;}
-.project-card-v2 .tech-line {color: #667eea; font-size: 12px; letter-spacing: 0.5px; margin-bottom: 12px;}
+.project-card-v2 .tech-line {color: #e8a87c; font-size: 12px; letter-spacing: 0.5px; margin-bottom: 12px;}
 .project-card-v2 .desc {color: #8b949e; font-size: 14px; line-height: 1.6;}
 .project-card-v2 a {
-    color: #667eea !important; text-decoration: none !important;
+    color: #e8a87c !important; text-decoration: none !important;
     font-size: 13px; font-weight: 600; display: inline-block; margin-top: 14px;
     transition: all 0.2s;
 }
-.project-card-v2 a:hover {color: #f093fb !important;}
+.project-card-v2 a:hover {color: #f0c27f !important;}
 
 .cert-item {
     display: flex; align-items: center; padding: 12px 0;
@@ -123,7 +124,7 @@ st.markdown("""
 }
 .cert-dot {
     width: 8px; height: 8px; border-radius: 50%; margin-right: 14px;
-    background: linear-gradient(135deg, #667eea, #764ba2); flex-shrink: 0;
+    background: linear-gradient(135deg, #e8a87c, #c9b1ff); flex-shrink: 0;
 }
 
 /* Beyond work card */
@@ -133,7 +134,7 @@ st.markdown("""
     text-align: center; transition: all 0.3s ease;
 }
 .hobby-card:hover {
-    border-color: #764ba2; box-shadow: 0 0 20px rgba(118,75,162,0.2);
+    border-color: #c9b1ff; box-shadow: 0 0 20px rgba(118,75,162,0.2);
     transform: translateY(-3px);
 }
 .hobby-icon {font-size: 28px; margin-bottom: 8px;}
@@ -146,10 +147,10 @@ st.markdown("""
 }
 .premium-footer p {color: #6e7681; font-size: 13px;}
 .premium-footer a {
-    color: #667eea !important; text-decoration: none !important;
+    color: #e8a87c !important; text-decoration: none !important;
     margin: 0 15px; font-weight: 500; transition: color 0.2s;
 }
-.premium-footer a:hover {color: #f093fb !important;}
+.premium-footer a:hover {color: #f0c27f !important;}
 
 #MainMenu {visibility: hidden;}
 footer {visibility: hidden;}
@@ -212,15 +213,15 @@ st.markdown("")
 st.markdown('<p class="glow-header">Who am I?</p>', unsafe_allow_html=True)
 st.markdown("""
 <p style="color:#c9d1d9; font-size:16px; line-height:1.9; max-width:850px;">
-I'm a data person who genuinely enjoys the process -- from cleaning messy datasets at 2 AM
-to watching a dashboard finally tell the right story.
-I build <b style="color:#667eea;">Power BI dashboards</b>, write <b style="color:#a78bfa;">complex SQL</b>,
-design <b style="color:#f093fb;">data models</b>, and deploy
-<b style="color:#34d399;">ML-powered applications</b> end-to-end.
+I'm someone who finds rhythm in everything -- whether it's the pattern in a dataset,
+the tempo of a piano piece, or the pace of a badminton rally.
+I build <b style="color:#e8a87c;">dashboards</b> that tell stories, write <b style="color:#c9b1ff;">SQL</b> that finds answers,
+and design <b style="color:#f0c27f;">data models</b> that make sense of chaos.
 <br><br>
-Outside of work, I'm probably on a badminton court, learning a new Japanese phrase,
-figuring out a piano piece, or reading a book with too many bookmarks in it.
-I love connecting with people, having good conversations, and finding fun in everything I do.
+When I'm not at my desk, I'm probably smashing shuttlecocks on a court,
+stumbling through a Japanese sentence, lost in a non-fiction book, or figuring out
+a new chord on the piano. I love good conversations, team energy, and finding
+something interesting in everything.
 </p>
 """, unsafe_allow_html=True)
 
@@ -277,7 +278,7 @@ st.markdown("""
         <div style="text-align:right;">
             <div class="number" style="font-size:28px;">76.5%</div>
             <div style="font-size:12px; color:#6e7681;">Aug 2021 -- July 2025</div>
-            <div style="font-size:11px; color:#667eea; margin-top:4px;">Rank #4 in Department</div>
+            <div style="font-size:11px; color:#e8a87c; margin-top:4px;">Rank #4 in Department</div>
         </div>
     </div>
 </div>
@@ -396,8 +397,8 @@ st.markdown('<p class="glow-header">Beyond the code</p>', unsafe_allow_html=True
 
 st.markdown("""
 <p style="color:#8b949e; font-size:14px; margin-bottom:20px;">
-I believe the best ideas come when you step away from the screen.
-Here's what keeps me going outside of work.
+The best version of me isn't behind a screen -- it's somewhere between
+a court, a keyboard, and a good book.
 </p>
 """, unsafe_allow_html=True)
 
@@ -425,9 +426,10 @@ st.markdown("")
 
 st.markdown("""
 <p style="color:#c9d1d9; font-size:15px; line-height:1.8; max-width:800px; margin-top:20px;">
-I love meeting new people, having honest conversations, and finding something fun in
-whatever I'm doing -- whether it's debugging code, smashing a shuttle, or figuring out
-how to say "I don't understand" in Japanese (まだわかりません, by the way).
+Data gives me structure. Sports give me energy. Music gives me patience.
+Books give me perspective. And people? People make all of it worth doing.
+<br><br>
+<span style="color:#c9b1ff; font-style:italic;">まだまだ学んでいます -- still learning, always.</span>
 </p>
 """, unsafe_allow_html=True)
 
@@ -437,12 +439,12 @@ st.markdown("")
 # ======================== FOOTER ========================
 st.markdown("""
 <div class="premium-footer">
-    <p style="font-size:16px; color:#c9d1d9;">I'd love to hear from you.</p>
+    <p style="font-size:16px; color:#c9d1d9;">Let's talk data, books, or badminton.</p>
     <p>
         <a href="mailto:garimagarg176@gmail.com">Email</a>
         <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
         <a href="https://github.com/Radhika0806" target="_blank">GitHub</a>
     </p>
-    <p style="margin-top:20px; font-size:11px; color:#30363d;">Built with Streamlit</p>
+    <p style="margin-top:20px; font-size:11px; color:#30363d;">Made with curiosity & Streamlit</p>
 </div>
 """, unsafe_allow_html=True)
