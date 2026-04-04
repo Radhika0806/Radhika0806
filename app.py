@@ -200,7 +200,6 @@ st.markdown('<p class="hero-tagline">Data Analyst &bull; BI Engineer &bull; AI/M
 st.markdown("""
 <div class="hero-links">
     <a href="mailto:garimagarg176@gmail.com">garimagarg176@gmail.com</a>
-
     <a href="https://linkedin.com/in/garima-garg-profile" target="_blank">LinkedIn</a>
     <a href="https://github.com/Radhika0806" target="_blank">GitHub</a>
 </div>
